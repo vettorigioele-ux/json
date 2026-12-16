@@ -1,0 +1,17 @@
+[
+   {
+      "nome":"ahmed",
+      "cognome":"khauldouni",
+      "classe":"3L",
+      "voti":[
+         {
+            "materia":"matematica",
+            "voto":6
+         },
+         {
+            "materia":"informatica",
+            "voto":9
+         }
+      ]
+   }
+]
